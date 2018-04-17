@@ -1,4 +1,6 @@
-<a href="images/register.png" target="_blank"><img align="left" src="images/register.png" height=300></a>
+<a href="images/register.png" target="_blank">
+<img align="left" src="images/register.png" height=300> 
+</a>
 
 La registrazione è un processo obbligatorio per tutti gli utenti che non intendono eseguire il login tramite social ( Google o Facebook ).
 
