@@ -1,4 +1,4 @@
-<a href="images/dasboard.png" target="_blank"><img align="left" src="images/dashboard.png" height=300></a>
+<a href="images/dashboard.png" target="_blank"><img align="left" src="images/dashboard.png" height=300></a>
 
 ## Dashboard
 
