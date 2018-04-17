@@ -1,4 +1,6 @@
-<img align="left" src="images/login.png" height=300px>
+<a href="images/login.png" target="_blank">
+<img align="left" src="images/login.png" height=300> 
+</a>
 
 La pagina di login consente di accedere a myBudget tramite social o tramite un utente standard.
 
