@@ -6,6 +6,7 @@
 * [[Dashboard]]
 * [[Ricerca movimenti]]
   * [[Movimento]]
+* [[Account]]
 * [[Invita utente]]
 * [[Notifiche]]
 * [[Preferenze]]
