@@ -4,8 +4,10 @@
   * [[Login]]
   * [[Registrazione]]
 * [[Dashboard]]
-* [[Ricerca movimenti]]
-  * [[Movimento]]
+* Movimenti
+  * [[Ricerca movimenti]]
+    * [[Movimento]]
+  * [[Movimenti pianificati]]
 * [[Account]]
 * [[Invita utente]]
 * [[Notifiche]]
